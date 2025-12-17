@@ -1,0 +1,46 @@
+import styled from "styled-components/native"
+import { RFValue } from "react-native-responsive-fontsize"
+import { shadowTemplateThree } from "@/utils/styles"
+
+const CardBody = styled.TouchableOpacity.attrs({ activeOpacity: 0.5 })`
+  flex-direction: column;
+  width: 100%;
+  padding: 14px 24px;
+  background-color: #eaeaea;
+  border-radius: 10px;
+  ${shadowTemplateThree}
+`
+const Title = styled.Text`
+  justify-content: center;
+  align-items: center;
+  font-size: ${RFValue(14)}px;
+  color: ${({ theme }) => theme.COLORS.GRAY_DARK};
+  font-family: ${({ theme }) => theme.FONTS.MAIN_MEDIUM};
+`
+
+const Desc = styled.Text`
+  justify-content: center;
+  align-items: center;
+  font-size: ${RFValue(10)}px;
+  color: ${({ theme }) => theme.COLORS.GRAY_DARK};
+  font-family: ${({ theme }) => theme.FONTS.MAIN_REGULAR};
+`
+
+const InfoContainer = styled.View`
+  flex-direction: row;
+  justify-content: space-between;
+`
+
+const TextColumn = styled.View`
+  margin-top: 20px;
+  flex-direction: column;
+`
+
+export const BankCVStyles = {
+  CardBody,
+
+  Desc,
+  Title,
+  TextColumn,
+  InfoContainer,
+}

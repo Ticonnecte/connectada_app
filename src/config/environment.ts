@@ -1,0 +1,11 @@
+export const config = {
+	DEV_MODE: process.env.EXPO_PUBLIC_MODE == "DEVELOPMENT" ? true : false,
+	LOG_MODE: process.env.EXPO_PUBLIC_MODE == "DEVELOPMENT" ? true : false,
+	API_TIMEOUT: 30000,
+	EXPO_PUBLIC_API_URL: process.env.EXPO_PUBLIC_API_URL,
+	// PREFEITURA PAULISTA
+	// TENANT_ID: 2,
+
+	// PREFEITURA MACHADOS
+	TENANT_ID: 16,
+}

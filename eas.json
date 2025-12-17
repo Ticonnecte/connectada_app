@@ -1,0 +1,43 @@
+{
+	"build": {
+		"preview": {
+			"android": {
+				"buildType": "apk"
+			},
+			"env": {
+				"EXPO_PUBLIC_API_URL": "https://connectaai.com.br/api",
+				"EXPO_PUBLIC_MODE": "DEVELOPMENT",
+				"EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyBZI1vGDUEzJF_2vudSeIUQenrCtKqsG5U"
+			}
+		},
+		"development": {
+			"android": {
+				"buildType": "apk",
+				"env": {
+					"EXPO_PUBLIC_API_URL": "https://connectaai.com.br/api",
+					"EXPO_PUBLIC_MODE": "DEVELOPMENT",
+					"EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyBZI1vGDUEzJF_2vudSeIUQenrCtKqsG5U"
+				}
+			},
+			"developmentClient": true,
+			"distribution": "internal"
+		},
+
+		"production": {
+			"env": {
+				"EXPO_PUBLIC_API_URL": "https://connectaai.com.br/api",
+				"EXPO_PUBLIC_MODE": "PRODUCTION",
+				"EXPO_PUBLIC_GOOGLE_MAPS_API_KEY": "AIzaSyBZI1vGDUEzJF_2vudSeIUQenrCtKqsG5U"
+			}
+		}
+	},
+	"submit": {
+    "production": {
+      "ios": {
+				"appleId": "thiago@ticonnecte.com.br",
+        "ascAppId": "6754772762",
+				"appleTeamId": "TJ2U93BF6Z"
+      }
+    }
+  }
+}
